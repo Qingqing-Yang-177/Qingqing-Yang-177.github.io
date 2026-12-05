@@ -12,6 +12,11 @@ title: Publications
 
 
 ### Publications
+<div style="margin: 0; margin-bottom: 20px;">
+  Goldway N, ..., <strong>Yang Q</strong>, et al. (2026). <br>
+  Reliability of a reinforcement-learning task battery across development <br>
+  <em>Submitted.</em> 
+</div>
 
 <div style="margin: 0; margin-bottom: 20px;">
   <strong>Yang Q</strong>, Li HH (2025). <br>
