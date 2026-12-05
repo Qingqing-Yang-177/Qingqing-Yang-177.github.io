@@ -8,7 +8,7 @@ title: Publications
   *denotes equal contribution<br>
   <sup>#</sup>denotes corresponding author
 </div>
-`Lastest update: July 2026`
+`Lastest update: Dec 2026`
 
 
 ### Publications
