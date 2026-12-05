@@ -6,7 +6,6 @@ title: Publications
 
 <div style="margin: 0; font-size: .9em; margin-bottom: 5px;">
   *denotes equal contribution<br>
-  <sup>#</sup>denotes corresponding author
 </div>
 `Lastest update: Dec 2026`
 
